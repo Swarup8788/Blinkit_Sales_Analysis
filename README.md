@@ -6,7 +6,9 @@ This project analyzes 8,523 sales records across 12 columns, covering product de
 
 # Tools and Technologies
 1.Python
+
 2.Pandas (data manipulation)
+
 3.NumPy (numerical operations)
 4.Matplotlib (charts)
 5.Seaborn (statistical visualization)
