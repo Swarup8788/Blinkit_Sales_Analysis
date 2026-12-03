@@ -10,23 +10,34 @@ This project analyzes 8,523 sales records across 12 columns, covering product de
 2.Pandas (data manipulation)
 
 3.NumPy (numerical operations)
+
 4.Matplotlib (charts)
+
 5.Seaborn (statistical visualization)
+
 6.Jupyter Notebook
 
 # Project Workflow
 1.Import libraries and raw data
+
 2.Inspect data (head, tail, shape, columns, dtypes)
+
 3.Clean inconsistent values
+
 4.Calculate business KPIs
+
 5.Build visualizations
+
 6.Extract insights and recommendations
 
 # KPIs
 
 1.total_sales = df['Sales'].sum()
+
 2.avg_sales = df['Sales'].mean()
+
 3.no_of_items_sold = df['Sales'].count()
+
 4.avg_ratings = df['Rating'].mean()
 
 
