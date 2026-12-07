@@ -40,4 +40,14 @@ This project analyzes 8,523 sales records across 12 columns, covering product de
 
 4.avg_ratings = df['Rating'].mean()
 
+# Sample Charts
+1.TOTAL SALES BY FAT CONTENTS
+sales_by_fat = df.groupby('Item Fat Content')['Sales'].sum()
 
+plt.pie(sales_by_fat, labels = sales_by_fat.index,
+                        autopct = '%.1f%%',
+                        startangle = 90)
+
+plt.title('Sales by Fat Content')
+plt.axis('equal')
+plt.show()
